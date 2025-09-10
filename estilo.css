@@ -1,0 +1,35 @@
+body{
+    background-color: beige;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+.eHtml button{
+    background-color: rgb(12, 238, 215);
+    color: rgb(73, 72, 72);
+    border-radius: 15px;     
+    width: 250px;
+    height: 40px;   
+    font-weight: bold;     
+}
+.eHtml button:hover{
+    cursor: pointer;
+    background-color: aquamarine;
+}
+.eHtml{
+    width: auto;
+    height: auto;    
+    display: flex;  
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.bHtml{
+    display:flex;
+    flex-wrap: wrap;    
+    box-sizing:border-box;
+    height: auto;
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
